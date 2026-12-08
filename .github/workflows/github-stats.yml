@@ -4,8 +4,6 @@ on:
   schedule:
     - cron: '0 4 * * *'
   workflow_dispatch:
-  push:
-    branches: [feat/ai-team-lead]
 
 permissions:
   contents: write
