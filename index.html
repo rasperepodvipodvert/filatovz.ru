@@ -88,31 +88,46 @@
             <div class="container">
                 <div class="oss__head">
                     <h2 class="section-title">Открытый код</h2>
-                    <a class="oss__all" href="https://github.com/rasperepodvipodvert" target="_blank" rel="noopener">@rasperepodvipodvert →</a>
+                    <div class="oss__right">
+                        <span class="oss__status" data-gh="status">данные GitHub</span>
+                        <a class="oss__all" href="https://github.com/rasperepodvipodvert" target="_blank" rel="noopener">@rasperepodvipodvert →</a>
+                    </div>
                 </div>
-                <div class="oss__grid">
-                    <a class="oss__item" href="https://github.com/laurent22/joplin" target="_blank" rel="noopener">
-                        <span class="oss__repo">laurent22/joplin</span><span class="oss__stars">57,5k ★</span>
-                        <span class="oss__what">перевод ru_RU</span>
-                    </a>
-                    <a class="oss__item" href="https://github.com/instagrambot/instabot" target="_blank" rel="noopener">
-                        <span class="oss__repo">instagrambot/instabot</span><span class="oss__stars">4,9k ★</span>
-                        <span class="oss__what">20 коммитов</span>
-                    </a>
-                    <a class="oss__item" href="https://github.com/ovis-sh/ovis" target="_blank" rel="noopener">
-                        <span class="oss__repo">ovis-sh/ovis</span><span class="oss__stars">2,4k ★</span>
-                        <span class="oss__what">fix Codex native chats</span>
-                    </a>
-                    <a class="oss__item" href="https://github.com/bitrixdock/bitrixdock" target="_blank" rel="noopener">
-                        <span class="oss__repo">bitrixdock/bitrixdock</span><span class="oss__stars">618 ★</span>
-                        <span class="oss__what">8 PR: Docker, PHP, nginx</span>
-                    </a>
-                    <a class="oss__item" href="https://github.com/clockify/browser-extension" target="_blank" rel="noopener">
-                        <span class="oss__repo">clockify/browser-extension</span><span class="oss__stars">206 ★</span>
-                        <span class="oss__what">Todoist UI</span>
-                    </a>
+
+                <div class="oss__stats">
+                    <div><div class="oss__num" data-gh="merged">14</div><div class="oss__lbl">merged PR</div></div>
+                    <div><div class="oss__num" data-gh="projects">6</div><div class="oss__lbl">проектов</div></div>
+                    <div><div class="oss__num" data-gh="stars">65,6k</div><div class="oss__lbl">★ суммарно</div></div>
                 </div>
-                <p class="oss__note">14 merged PR в 6 проектах · 20 коммитов в instabot</p>
+
+                <div class="oss__cards">
+                    <a class="oss__card" href="https://github.com/laurent22/joplin" target="_blank" rel="noopener">
+                        <div class="oss__top"><img class="oss__ava" src="projects/avatars/joplin.png" alt="" width="22" height="22"><span class="oss__repo">laurent22/joplin</span><span class="oss__stars" data-repo="laurent22/joplin">57,5k ★</span></div>
+                        <div class="oss__what">Перевод ru_RU</div>
+                        <div class="oss__meta">2019 · merged PR</div>
+                    </a>
+                    <a class="oss__card" href="https://github.com/instagrambot/instabot" target="_blank" rel="noopener">
+                        <div class="oss__top"><img class="oss__ava" src="projects/avatars/instabot.png" alt="" width="22" height="22"><span class="oss__repo">instagrambot/instabot</span><span class="oss__stars" data-repo="instagrambot/instabot">4,9k ★</span></div>
+                        <div class="oss__what">20 коммитов</div>
+                        <div class="oss__meta">2017 · код</div>
+                    </a>
+                    <a class="oss__card" href="https://github.com/ovis-sh/ovis" target="_blank" rel="noopener">
+                        <div class="oss__top"><img class="oss__ava" src="projects/avatars/ovis.png" alt="" width="22" height="22"><span class="oss__repo">ovis-sh/ovis</span><span class="oss__stars" data-repo="ovis-sh/ovis">2,4k ★</span></div>
+                        <div class="oss__what">Fix Codex native chats</div>
+                        <div class="oss__meta">2026 · merged PR</div>
+                    </a>
+                    <a class="oss__card" href="https://github.com/bitrixdock/bitrixdock" target="_blank" rel="noopener">
+                        <div class="oss__top"><img class="oss__ava" src="projects/avatars/bitrixdock.png" alt="" width="22" height="22"><span class="oss__repo">bitrixdock/bitrixdock</span><span class="oss__stars" data-repo="bitrixdock/bitrixdock">618 ★</span></div>
+                        <div class="oss__what">Docker, PHP, nginx</div>
+                        <div class="oss__meta">2018–2020 · 8 PR</div>
+                    </a>
+                    <a class="oss__card" href="https://github.com/clockify/browser-extension" target="_blank" rel="noopener">
+                        <div class="oss__top"><img class="oss__ava" src="projects/avatars/clockify.png" alt="" width="22" height="22"><span class="oss__repo">clockify/browser-extension</span><span class="oss__stars" data-repo="clockify/browser-extension">206 ★</span></div>
+                        <div class="oss__what">Todoist UI</div>
+                        <div class="oss__meta">2020 · merged PR</div>
+                    </a>
+                    <a class="oss__card oss__card--all" href="https://github.com/rasperepodvipodvert" target="_blank" rel="noopener">все PR на GitHub →</a>
+                </div>
             </div>
         </section>
 
@@ -325,5 +340,6 @@
             <a href="https://filatovz.ru">filatovz.ru</a>
         </div>
     </footer>
+    <script src="github.js" defer></script>
 </body>
 </html>
