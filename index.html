@@ -135,9 +135,15 @@
 
         <section id="projects" class="section section--gray">
             <div class="container">
-                <h2 class="section-title">Проекты</h2>
+                <div class="projects__head">
+                    <h2 class="section-title">Проекты</h2>
+                    <div class="projects__nav">
+                        <button class="projects__btn" type="button" data-projects="prev" aria-label="Предыдущий проект">←</button>
+                        <button class="projects__btn" type="button" data-projects="next" aria-label="Следующий проект">→</button>
+                    </div>
+                </div>
 
-                <div class="projects">
+                <div class="projects" tabindex="0" role="group" aria-label="Проекты">
                     <article class="project">
                         <div class="project__media">
                             <img src="projects/contour.png" alt="Схема агентского контура: Paseo, omp, Ovis, Herdr, AOE" width="1200" height="675" loading="lazy">
@@ -214,7 +220,31 @@
                             </details>
                         </div>
                     </article>
+
+                    <article class="project project--case">
+                        <div class="project__media">
+                            <img src="projects/nashvek.png" alt="Облако точек упирается в белую линию, за ней единицы запросов" width="1200" height="675" loading="lazy">
+                        </div>
+                        <div class="project__body">
+                            <div class="project__head">
+                                <h3 class="project__title">Сайт под атакой ботов</h3>
+                                <span class="project__status">кейс</span>
+                            </div>
+                            <p class="project__teaser">Каталог клиента падал волнами. Причина — ботнет; закрыл вход ему, а не людям.</p>
+                            <details class="project__more" open>
+                                <summary>Подробнее</summary>
+                                <ul class="project__steps">
+                                    <li><b>Проблема.</b> Тысячи ботов листали каталог, сервер не выдерживал.</li>
+                                    <li><b>Решение.</b> Фильтр в nginx по виду ссылки — отказ до PHP, без правок кода.</li>
+                                    <li><b>Итог.</b> Боты не доходят до сервера, люди и поисковики заходят как раньше.</li>
+                                </ul>
+                                <ul class="project__tags"><li>nginx</li><li>Bitrix</li><li>DDoS</li></ul>
+                            </details>
+                        </div>
+                    </article>
                 </div>
+
+                <div class="projects__dots" data-projects="dots"></div>
 
                 <p class="projects__more">Также: Alice → LLM bridge, AI Tracker.</p>
             </div>
@@ -344,5 +374,6 @@
     </footer>
     <script src="dots.js" defer></script>
     <script src="github.js" defer></script>
+    <script src="projects.js" defer></script>
 </body>
 </html>
