@@ -109,6 +109,22 @@ p { margin: 0 0 12px; color: #cbd5e1; }
     padding: 3px 9px;
 }
 
+/* Offer: команда агентов */
+.offer__lead { font-size: 22px; line-height: 1.35; color: var(--accent); font-weight: 600; margin-bottom: 4px; }
+.offer__sub { font-size: 15px; color: var(--text-main); margin-bottom: 12px; }
+.offer__human { font-size: 13.5px; line-height: 1.55; color: #cbd5e1; border-left: 2px solid var(--accent); padding-left: 12px; margin-bottom: 24px; }
+.offer__cols { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-bottom: 24px; }
+.offer__col { border: 1px solid var(--line); border-radius: 6px; background: var(--bg-card); padding: 14px 16px; }
+.offer__col h3 { font-family: var(--font-mono); font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.1em; color: var(--text-muted); margin-bottom: 8px; }
+.offer__col ul { margin: 0; padding-left: 16px; font-size: 13px; line-height: 1.6; color: #cbd5e1; }
+.offer__col li { margin-bottom: 3px; }
+.offer__tasks-title { font-family: var(--font-mono); font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.1em; color: var(--text-muted); margin-bottom: 8px; }
+.offer .chips { margin: 0 0 20px; }
+.offer__cta-lead { font-size: 14px; color: var(--accent); margin-bottom: 10px; }
+.offer__cta { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.offer__cta a { display: inline-block; min-width: 190px; text-align: center; border: 1px solid rgba(255, 255, 255, 0.35); border-radius: 5px; padding: 11px 18px; font-size: 13px; font-family: var(--font-mono); color: var(--accent); }
+.offer__cta a:hover { border-color: rgba(255, 255, 255, 0.6); opacity: 1; }
+
 /* Open source */
 .oss { background: rgba(15, 15, 15, 0.6); border-bottom: 1px solid var(--line); padding: 18px 0; }
 .oss__head { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; margin-bottom: 6px; }
@@ -318,6 +334,8 @@ a.project__media:hover img { transform: scale(1.03); }
     .oss { padding: 14px 0; }
     .project { flex-basis: 86%; }
     .about-text { grid-template-columns: 1fr; }
+    .offer__cols { grid-template-columns: 1fr; }
+    .offer__lead { font-size: 19px; }
     .timeline { --left: 0px; }
     .timeline::before { display: none; }
     .job { padding-left: 0; padding-bottom: 24px; }
@@ -330,6 +348,7 @@ a.project__media:hover img { transform: scale(1.03); }
 @media (max-width: 600px) {
     .logo__role { display: none; }
     .contacts-mini { display: none; }
+    .header__inner { padding: 0 14px; gap: 10px; }
     .nav { gap: 10px; }
     .nav a { font-size: 11.5px; }
     .section { padding: 40px 0; }
