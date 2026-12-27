@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-26T10:53:14Z",
+  "updated": "2026-12-27T11:01:53Z",
   "merged_pr": 14,
   "projects": 6,
-  "total_stars": 66038,
+  "total_stars": 66061,
   "repos": {
-    "laurent22/joplin": 57821,
-    "instagrambot/instabot": 4900,
-    "ovis-sh/ovis": 2493,
+    "laurent22/joplin": 57844,
+    "instagrambot/instabot": 4898,
+    "ovis-sh/ovis": 2495,
     "bitrixdock/bitrixdock": 618,
     "clockify/browser-extension": 206
   }
